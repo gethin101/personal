@@ -66,3 +66,50 @@ indicators.forEach((indicator, index) => {
         showSlide(index);
     });
 });
+
+const softwareTrack = document.querySelector(".software-track");
+const softwareCards = document.querySelectorAll(".software-card");
+
+const softwarePrev = document.querySelector(".software-prev");
+const softwareNext = document.querySelector(".software-next");
+
+let softwareIndex = 0;
+
+function getVisibleCards() {
+    if (window.innerWidth <= 600) return 1;
+    if (window.innerWidth <= 900) return 2;
+    return 3;
+}
+
+function updateSoftwareSlider() {
+    const visibleCards = getVisibleCards();
+    const maxIndex = softwareCards.length - visibleCards;
+
+    softwareIndex = Math.max(0, Math.min(softwareIndex, maxIndex));
+
+    const cardWidth = softwareCards[0].getBoundingClientRect().width;
+    const gap = parseFloat(getComputedStyle(softwareTrack).gap) || 0;
+
+    softwareTrack.style.transform =
+        `translateX(-${softwareIndex * (cardWidth + gap)}px)`;
+
+    softwarePrev.disabled = softwareIndex === 0;
+    softwareNext.disabled = softwareIndex === maxIndex;
+}
+
+softwarePrev.addEventListener("click", () => {
+    softwareIndex = Math.max(0, softwareIndex - getVisibleCards());
+    updateSoftwareSlider();
+});
+
+softwareNext.addEventListener("click", () => {
+    softwareIndex = Math.min(
+        softwareCards.length - getVisibleCards(),
+        softwareIndex + getVisibleCards()
+    );
+    updateSoftwareSlider();
+});
+
+window.addEventListener("resize", updateSoftwareSlider);
+
+updateSoftwareSlider();
