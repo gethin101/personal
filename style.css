@@ -544,3 +544,46 @@ section h2 {
         flex-basis: 100%;
     }
 }
+
+.hackclub-content {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+#hackclub p {
+    flex: 1;
+    max-width: 750px;
+    font-size: 21px;
+    line-height: 1.4;
+    margin: 0;
+    color: #8892b0;
+}
+
+.hackclub-logo {
+    width: 180px;
+    height: auto;
+    border-radius: 16px;
+    flex-shrink: 0;
+}
+
+#hackclub:hover .highlight {
+    color: #64ffda;
+    transition: color 0.3s ease;
+}
+
+@media (max-width: 768px) {
+    .hackclub-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+
+    #hackclub p {
+        font-size: 19px;
+    }
+
+    .hackclub-logo {
+        width: 140px;
+    }
+}
