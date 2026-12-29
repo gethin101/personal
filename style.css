@@ -587,3 +587,53 @@ section h2 {
         width: 140px;
     }
 }
+
+.hackclub-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 50px;
+    align-items: stretch;
+}
+
+.hackclub-gallery-left,
+.hackclub-gallery-right {
+    min-width: 0;
+}
+
+.hackclub-gallery-left {
+    display: flex;
+    align-items: stretch;
+}
+
+.hackclub-gallery-left img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    border-radius: 16px;
+    border: 1px solid #233554;
+}
+
+
+.hackclub-gallery-right {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.hackclub-gallery-right img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    border: 1px solid #233554;
+}
+
+@media (max-width: 768px) {
+    .hackclub-gallery {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin-top: 35px;
+    }
+}
