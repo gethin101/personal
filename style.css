@@ -114,7 +114,6 @@ section h2 {
     transition: color 0.3s ease;
 }
 
-
 .hardware-carousel {
     height: 600px;
     width: 100%;
@@ -280,6 +279,102 @@ section h2 {
     background-color: #64ffda;
 }
 
+.hardware-project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 35px;
+}
+
+.hardware-project-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 320px;
+    padding: 28px;
+    background-color: #112240;
+    border-radius: 16px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.hardware-project-card:hover {
+    transform: translateY(-5px);
+    background-color: #172e50;
+}
+
+.card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.folder-icon {
+    width: 27px;
+    height: 27px;
+    filter: invert(85%) sepia(30%) saturate(700%) hue-rotate(105deg);
+}
+
+.card-links {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.card-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s ease;
+}
+
+.card-links a:hover {
+    transform: translateY(-2px);
+}
+
+.card-github-icon {
+    width: 21px;
+    height: 21px;
+    filter: invert(85%) sepia(30%) saturate(700%) hue-rotate(105deg);
+}
+
+.link-icon {
+    width: 24px;
+    height: 24px;
+    filter: invert(85%) sepia(30%) saturate(700%) hue-rotate(105deg);
+}
+
+.hardware-project-card h3 {
+    font-size: 27px;
+    line-height: 1.2;
+    margin: 0 0 12px;
+}
+
+.hardware-project-card p {
+    font-size: 19px;
+    line-height: 1.4;
+    color: #8892b0;
+    margin: 0;
+}
+
+.card-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 15px;
+    margin-top: auto;
+    padding-top: 25px;
+}
+
+.card-tags span {
+    font-size: 15px;
+    color: #8892b0;
+}
+
+@media (max-width: 900px) {
+    .hardware-project-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
 @media (max-width: 768px) {
     nav {
         flex-wrap: wrap;
@@ -326,5 +421,11 @@ section h2 {
 
     .slide-content p {
         font-size: 16px;
+    }
+}
+
+@media (max-width: 600px) {
+    .hardware-project-grid {
+        grid-template-columns: 1fr;
     }
 }
