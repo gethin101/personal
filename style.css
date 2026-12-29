@@ -49,7 +49,7 @@ nav a {
 }
 
 nav a:hover {
-    color: #64ffda;
+    color: #33ccff;
 }
 
 section {
@@ -105,12 +105,12 @@ section h2 {
 }
 
 #about:hover .highlight {
-    color: #64ffda;
+    color: #33ccff;
     transition: color 0.3s ease;
 }
 
 #home:hover .highlight {
-    color: #64ffda;
+    color: #33ccff;
     transition: color 0.3s ease;
 }
 
@@ -189,7 +189,7 @@ section h2 {
 }
 
 .slide-content a {
-    color: #64ffda;
+    color: #33ccff;
     text-decoration: none;
     font-size: 18px;
     font-weight: bold;
@@ -207,8 +207,8 @@ section h2 {
     gap: 10px;
     margin-top: 8px;
     padding: 10px 22px;
-    color: #64ffda;
-    border: 1px solid #64ffda;
+    color: #33ccff;
+    border: 1px solid #33ccff;
     border-radius: 6px;
     text-decoration: none;
     font-size: 17px;
@@ -229,7 +229,8 @@ section h2 {
 .github-icon {
     width: 18px;
     height: 18px;
-    filter: invert(85%) sepia(30%) saturate(700%) hue-rotate(105deg);
+    filter: invert(65%) sepia(77%) saturate(1701%) hue-rotate(159deg) brightness(104%) contrast(101%);
+
 }
 
 .carousel-prev,
@@ -256,7 +257,7 @@ section h2 {
 
 .carousel-prev:hover,
 .carousel-next:hover {
-    color: #64ffda;
+    color: #33ccff;
 }
 
 .carousel-indicators {
@@ -276,7 +277,7 @@ section h2 {
 }
 
 .carousel-indicators button.active {
-    background-color: #64ffda;
+    background-color: #33ccff;
 }
 
 .hardware-project-grid {
@@ -311,7 +312,8 @@ section h2 {
 .folder-icon {
     width: 27px;
     height: 27px;
-    filter: invert(85%) sepia(30%) saturate(700%) hue-rotate(105deg);
+    filter: invert(65%) sepia(77%) saturate(1701%) hue-rotate(159deg) brightness(104%) contrast(101%);
+
 }
 
 .card-links {
@@ -334,13 +336,15 @@ section h2 {
 .card-github-icon {
     width: 21px;
     height: 21px;
-    filter: invert(85%) sepia(30%) saturate(700%) hue-rotate(105deg);
+    filter: invert(65%) sepia(77%) saturate(1701%) hue-rotate(159deg) brightness(104%) contrast(101%);
+
 }
 
 .link-icon {
     width: 24px;
     height: 24px;
-    filter: invert(85%) sepia(30%) saturate(700%) hue-rotate(105deg);
+    filter: invert(65%) sepia(77%) saturate(1701%) hue-rotate(159deg) brightness(104%) contrast(101%);
+
 }
 
 .hardware-project-card h3 {
@@ -452,7 +456,7 @@ section h2 {
     border-radius: 50%;
     border: 1px solid #233554;
     background: transparent;
-    color: #64ffda;
+    color: #33ccff;
     font-size: 20px;
     cursor: pointer;
     transition: background-color 0.2s;
@@ -511,7 +515,7 @@ section h2 {
 }
 
 .software-card a {
-    color: #64ffda;
+    color: #33ccff;
     text-decoration: none;
     font-size: 17px;
 }
@@ -568,7 +572,7 @@ section h2 {
 }
 
 #hackclub:hover .highlight {
-    color: #64ffda;
+    color: #33ccff;
     transition: color 0.3s ease;
 }
 
